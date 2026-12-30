@@ -1,144 +1,60 @@
 # DTEN Ethical Hacking Essentials Internship
 
-This repository contains my practical work and documentation completed during the **Ethical Hacking Essentials Internship** with **Daryl Tech & Educational Network (DTEN)**.
+This repository documents practical work completed during the Ethical Hacking Essentials internship with **Daryl Tech & Educational Network (DTEN)**. The exercises developed foundational skills in reconnaissance, web application security testing, controlled lab exploitation concepts, and CTF-style investigation.
 
-The internship focused on practical cybersecurity concepts including reconnaissance, vulnerability assessment, web application security testing, exploitation in controlled laboratory environments, and Capture The Flag (CTF) challenges.
+All testing described here was performed in authorized educational environments and intentionally vulnerable targets.
 
-## About the Internship
+## Internship Work
 
-The programme provided hands-on experience with common cybersecurity tools and techniques through intentionally vulnerable laboratory environments and beginner-friendly security challenges.
+### Task 1 — Reconnaissance and Footprinting
 
-All security testing documented in this repository was conducted in authorized lab environments for educational and defensive cybersecurity purposes.
+- Identify reachable hosts and exposed services in a controlled lab.
+- Perform port and service enumeration with Nmap.
+- Record observations and supporting evidence.
 
-## Internship Tasks
+### Task 2 — Vulnerable Web Application Testing
 
-### Task 1 — Reconnaissance & Footprinting
+- Test the intentionally vulnerable OWASP Juice Shop application.
+- Inspect HTTP traffic and application behavior using Burp Suite and a browser.
+- Explore common web security issues such as injection, cross-site scripting, and authentication weaknesses in the lab.
+- Document findings, impact, and remediation considerations.
 
-Conducted reconnaissance and service enumeration against a controlled laboratory target.
+### Task 3 — Beginner CTF
 
-**Key activities:**
+- Complete a beginner-level TryHackMe challenge.
+- Practice web enumeration, endpoint discovery, and source inspection.
+- Record the investigation and evidence in a write-up.
 
-* Network reconnaissance
-* Port and service enumeration
-* Service/version identification
-* Web application identification
-* Security observations and documentation
+The repository contains task reports, notes, and screenshots where available. Refer to the task folders for the exact evidence and scope of each exercise.
 
-**Tools used:**
+## Tools and Platforms
 
-* Kali Linux
-* Nmap
-* VirtualBox
-* OWASP Juice Shop
+- Kali Linux
+- Nmap
+- Burp Suite
+- OWASP Juice Shop
+- TryHackMe
+- Linux command-line tools
+- VirtualBox
 
-[View Task 1 →](./Task-1-Reconnassaice-on-target/)
+## Skills Practised
 
----
+- Network reconnaissance and service enumeration
+- HTTP request and response inspection
+- Web application security testing
+- Vulnerability identification and impact analysis
+- CTF problem-solving
+- Technical reporting and evidence organization
 
-### Task 2 — Exploit a Vulnerable Web Application
+## Responsible Testing
 
-Performed security testing against the intentionally vulnerable **OWASP Juice Shop** application.
+Only test systems that you own or are explicitly authorized to assess. The techniques and notes are provided for education and defensive security improvement, not unauthorized access.
 
-**Key activities:**
+## Related Repository
 
-* HTTP traffic analysis
-* SQL Injection testing
-* Cross-Site Scripting (XSS) testing
-* Authentication testing
-* Administrative functionality testing
-* Application configuration endpoint analysis
-* Security impact and remediation analysis
-
-**Tools used:**
-
-* Kali Linux
-* Burp Suite
-* OWASP Juice Shop
-* Web browser
-
-[View Task 2 →](./Task-2-Juice-Shop-Exploitation/)
-
----
-
-### Task 3 — Beginner CTF Write-Up
-
-Completed a beginner-level cybersecurity challenge on **TryHackMe**.
-
-**Key activities:**
-
-* Network reconnaissance
-* Web application enumeration
-* Source-code inspection
-* Hidden endpoint discovery
-* Administrative page enumeration
-* User information enumeration
-
-**Tools used:**
-
-* TryHackMe AttackBox
-* Nmap
-* Web browser
-* Linux command-line tools
-
-[View Task 3 →](./Task-3-Beginner-CTF/)
-
-## Repository Structure
-
-```text
-DTEN-Ethical-Hacking-Essentials/
-│
-├── Task-1-Reconnaissance/
-│   ├── Report/
-│   ├── Screenshots/
-│   └── README.md
-│
-├── Task-2-Vulnerable-Web-App/
-│   ├── Report/
-│   ├── Screenshots/
-│   └── README.md
-│
-└── Task-3-Beginner-CTF/
-    ├── Screenshots/
-    └── README.md
-```
-
-## Skills Demonstrated
-
-* Network reconnaissance
-* Port and service enumeration
-* Web application security testing
-* Vulnerability identification
-* SQL Injection testing
-* Cross-Site Scripting testing
-* HTTP request analysis
-* Burp Suite usage
-* Authentication security testing
-* Web application enumeration
-* CTF problem solving
-* Security documentation and reporting
-
-## Cybersecurity Tools & Platforms
-
-* Kali Linux
-* Nmap
-* Burp Suite
-* OWASP Juice Shop
-* VirtualBox
-* TryHackMe
-* Linux command-line tools
-
-## Ethics & Responsible Security
-
-All activities documented in this repository were performed within authorized educational environments.
-
-The techniques demonstrated are intended for cybersecurity education, vulnerability identification, security assessment, and defensive security improvement. No unauthorized systems were targeted.
+The broader [Cybersecurity-Labs](https://github.com/AddoRichmond-GH/Cybersecurity-Labs) repository retains a separate collection of cybersecurity learning notes and selected overlapping DTEN lab material. Both repositories are intentionally preserved; this internship repository is the focused programme record.
 
 ## Author
 
-**Richmond Addo**
-
-BSc Cybersecurity
-University of Mines and Technology (UMaT)
-
-**Internship:** Ethical Hacking Essentials
-**Organization:** Daryl Tech & Educational Network (DTEN)
+Richmond Addo  
+BSc Cybersecurity, University of Mines and Technology (UMaT), Ghana
